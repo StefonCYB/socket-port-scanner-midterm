@@ -1,7 +1,7 @@
 import socket
 from datetime import datetime
 
-# Simple TCP client that connects to the server and exchanges messages.
+# TCP client that connects to the server and exchanges messages.
 
 HOST = "127.0.0.1"  # Server IP address
 PORT = 5050        # Server port number
