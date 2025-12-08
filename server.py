@@ -1,7 +1,7 @@
 import socket
 from datetime import datetime
 
-# Simple TCP server that listens for one client and echoes messages.
+# TCP server that listens for one client and echoes messages.
 
 HOST = "127.0.0.1"
 PORT = 5050
