@@ -2,7 +2,7 @@ import socket
 import time
 from datetime import datetime
 
-# Simple TCP port scanner for localhost and scanme.nmap.org.
+# TCP port scanner for localhost and scanme.nmap.org.
 # Scans a range of ports and shows which ones are open.
 
 print(f"[{datetime.now()}] Port scanner started.")
